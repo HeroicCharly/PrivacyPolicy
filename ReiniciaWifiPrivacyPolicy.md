@@ -1,5 +1,5 @@
 # ReiniciaWifi
-Effective Date: November 25th 2026
+Effective Date: December 2nd 2026
 
 *[Versión en español más abajo](#política-de-privacidad-en-español)*
 
@@ -24,7 +24,7 @@ A help message includes:
 - The text you write.
 - Your email address, only if you enter one so we can reply.
 - Your phone's support code: a short code derived from Android's ID for this app. It cannot be turned back into that ID and does not identify you personally.
-- Technical details about the app and your phone: the app version, your phone's maker and model, the maker's version of Android (for example MIUI or One UI), the Android version, the app's language and your phone's language, how the app was installed (for example from Google Play), which of the app's language, screen and processor packages are installed, and what Google Play last answered about the Premium plans (a result code, such as OK or SERVICE_UNAVAILABLE, and how many plans and active subscriptions it listed). They help us find problems specific to a phone, an installation or a store account, and contain nothing that identifies you.
+- Technical details about the app and your phone: the app version, your phone's maker and model, the maker's version of Android (for example MIUI or One UI), the Android version, the app's language and your phone's language, how the app was installed (for example from Google Play), which of the app's language, screen and processor packages are installed, and what Google Play last answered about the Premium plans (a result code, such as OK or SERVICE_UNAVAILABLE, and how many plans and active subscriptions it listed), and an identifier of the place your Premium subscription or gift code has on our server (not your purchase token or any payment detail), which lets us help with the phone limit. They help us find problems specific to a phone, an installation or a store account, and contain nothing that identifies you.
 
 We use this information only to answer you and fix problems with the app. Help messages are sent over an encrypted connection (HTTPS) to a private channel on Discord that only our support team can read. Discord acts as our service provider; see [Discord's Privacy Policy](https://discord.com/privacy). We do not sell or share this information with anyone else, and we do not use it for advertising.
 
@@ -76,6 +76,12 @@ If you have an active Premium subscription, the app asks our server to confirm i
 
 Our server uses the purchase token only to ask Google Play whether the subscription is active, and answers the app with a signed licence. A subscription can be used on up to 3 phones, so for each subscription the server keeps a one-way code of the purchase token (made with the same secret as the trial record) and, for each phone using it, that phone's one-way device code, its model, and when it first and last asked. If a fourth phone asks, the app shows the models and last use of the other three, so the person can free a place; a phone's place is also given back automatically after 45 days without use. We never receive your name, email, card or other payment details: Google handles them. We use this information only to check the subscription and apply the 3-phone limit, we don't share it with anyone and we don't use it for advertising. We keep it while the subscription is in use. These records are not linked to your name, your email, your support code or any message you send, so we can't look up one person's records. The server runs on Cloudflare, which acts as our service provider, and it asks Google Play, whose [Privacy Policy](https://policies.google.com/privacy) applies to what Google handles.
 
+### Gift codes
+If you enter a gift code, the app sends it to our server over an encrypted HTTPS connection, with the same one-way device code as the free trial record and your phone's model. Our server keeps a one-way code of the gift code and, for each phone using it, that phone's one-way device code, its model, and when it first and last asked, to apply the code's phone limit. We never receive your name, email or any payment detail. We use this only to check the code, we don't share it with anyone and we don't use it for advertising. These records are not linked to your name, your email, your support code or any message you send.
+
+### Freeing a place
+When you free a phone's place from the list, the server notes it, so a subscription or code can free at most 3 places a month. The note has no name or email.
+
 ## Purchases
 The Premium subscription is bought and paid for through Google Play. Google, not us, handles your payment details and your purchase, and we never receive your name, email, card or other payment information from it. The app asks Google Play, on your phone, whether you have an active subscription, and then asks our server to confirm it (see **Premium subscription check**). Google's [Privacy Policy](https://policies.google.com/privacy) applies to what it collects.
 
@@ -96,7 +102,7 @@ If you have any questions or concerns about this Privacy Policy, or want your he
 ---
 
 # Política de privacidad (en español)
-Fecha de entrada en vigor: 25 de noviembre de 2026
+Fecha de entrada en vigor: 2 de diciembre de 2026
 
 Esta Política de privacidad se aplica a la app para Android ReiniciaWifi (“nosotros”). ReiniciaWifi reinicia tu propio módem o router desde tu teléfono.
 
@@ -119,7 +125,7 @@ Un mensaje de ayuda incluye:
 - El texto que escribes.
 - Tu correo electrónico, solo si lo escribes para que te respondamos.
 - El código de soporte de tu teléfono: un código corto derivado del identificador de Android para esta app. No se puede convertir de vuelta en ese identificador y no te identifica personalmente.
-- Datos técnicos de la app y de tu teléfono: la versión de la app, la marca y el modelo de tu teléfono, la versión de Android del fabricante (por ejemplo MIUI o One UI), la versión de Android, el idioma de la app y el de tu teléfono, cómo se instaló la app (por ejemplo desde Google Play), cuáles de los paquetes de idioma, pantalla y procesador de la app están instalados, y lo último que respondió Google Play sobre los planes Premium (un código de resultado, como OK o SERVICE_UNAVAILABLE, y cuántos planes y suscripciones activas listó). Nos ayudan a encontrar problemas propios de un teléfono, de una instalación o de una cuenta de la tienda, y no contienen nada que te identifique.
+- Datos técnicos de la app y de tu teléfono: la versión de la app, la marca y el modelo de tu teléfono, la versión de Android del fabricante (por ejemplo MIUI o One UI), la versión de Android, el idioma de la app y el de tu teléfono, cómo se instaló la app (por ejemplo desde Google Play), cuáles de los paquetes de idioma, pantalla y procesador de la app están instalados, y lo último que respondió Google Play sobre los planes Premium (un código de resultado, como OK o SERVICE_UNAVAILABLE, y cuántos planes y suscripciones activas listó), y un identificador del lugar que tu suscripción Premium o código de regalo tiene en nuestro servidor (no es tu token de compra ni un dato de pago), que nos permite ayudarte con el límite de teléfonos. Nos ayudan a encontrar problemas propios de un teléfono, de una instalación o de una cuenta de la tienda, y no contienen nada que te identifique.
 
 Usamos esta información solo para responderte y corregir problemas de la app. Los mensajes de ayuda se envían por una conexión cifrada (HTTPS) a un canal privado de Discord que solo nuestro equipo de soporte puede leer. Discord actúa como nuestro proveedor de servicio; consulta la [Política de privacidad de Discord](https://discord.com/privacy). No vendemos ni compartimos esta información con nadie más, ni la usamos para publicidad.
 
@@ -170,6 +176,12 @@ Si tienes una suscripción Premium activa, la app le pide a nuestro servidor que
 - El modelo de tu teléfono, por ejemplo "Pixel 7".
 
 Nuestro servidor usa el token de compra solo para preguntarle a Google Play si la suscripción está activa, y le responde a la app con una licencia firmada. Una suscripción se puede usar en hasta 3 teléfonos, así que por cada suscripción el servidor guarda un código de un solo sentido del token de compra (hecho con el mismo secreto que el registro de la prueba) y, por cada teléfono que la usa, su código de un solo sentido del dispositivo, su modelo y cuándo preguntó por primera y por última vez. Si un cuarto teléfono pregunta, la app muestra los modelos y el último uso de los otros tres, para que la persona libere un lugar; además, el lugar de un teléfono se libera solo después de 45 días sin uso. Nunca recibimos tu nombre, correo, tarjeta ni otros datos de pago: los maneja Google. Usamos esta información solo para revisar la suscripción y aplicar el límite de 3 teléfonos, no la compartimos con nadie ni la usamos para publicidad. La conservamos mientras la suscripción esté en uso. Estos registros no están ligados a tu nombre, tu correo, tu código de soporte ni a ningún mensaje que envíes, así que no podemos buscar los registros de una persona. El servidor funciona en Cloudflare, que actúa como nuestro proveedor de servicio, y le pregunta a Google Play, a cuyo tratamiento le aplica la [Política de privacidad de Google](https://policies.google.com/privacy).
+
+### Códigos de regalo
+Si escribes un código de regalo, la app lo envía a nuestro servidor por una conexión cifrada (HTTPS), con el mismo código de un solo sentido del dispositivo que el registro de la prueba y el modelo de tu teléfono. Nuestro servidor guarda un código de un solo sentido del código de regalo y, por cada teléfono que lo usa, su código de un solo sentido del dispositivo, su modelo y cuándo preguntó por primera y por última vez, para aplicar el límite de teléfonos del código. Nunca recibimos tu nombre, correo ni datos de pago. Usamos esto solo para revisar el código, no lo compartimos con nadie ni lo usamos para publicidad. Estos registros no están ligados a tu nombre, tu correo, tu código de soporte ni a ningún mensaje que envíes.
+
+### Liberar un lugar
+Cuando liberas el lugar de un teléfono de la lista, el servidor lo anota, para que una suscripción o un código libere como máximo 3 lugares al mes. La anotación no lleva nombre ni correo.
 
 ## Compras
 La suscripción Premium se compra y se paga a través de Google Play. Google, no nosotros, maneja tus datos de pago y tu compra, y nunca recibimos de ahí tu nombre, correo, tarjeta ni otros datos de pago. La app le pregunta a Google Play, en tu teléfono, si tienes una suscripción activa, y luego le pide a nuestro servidor que lo confirme (ver **Revisión de la suscripción Premium**). A lo que Google recopila le aplica la [Política de privacidad de Google](https://policies.google.com/privacy).
