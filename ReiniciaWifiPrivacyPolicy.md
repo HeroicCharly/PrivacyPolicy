@@ -1,5 +1,5 @@
 # ReiniciaWifi
-Effective Date: December 2nd 2026
+Effective Date: December 15th 2026
 
 *[Versión en español más abajo](#política-de-privacidad-en-español)*
 
@@ -11,6 +11,8 @@ This Privacy Policy applies to the ReiniciaWifi Android app (referred to as “w
 - **Scheduled restart:** the time and days you choose, the saved network it applies to, whether each scheduled restart worked, and a count of the restarts you have made with the app. The schedule is stored encrypted; all of it stays on your phone only.
 - **Restart logs:** a short record of your latest manual and scheduled restarts (when, the result, your modem's model and local address, and whether your phone allowed what a scheduled restart needs). It stays on your phone unless you attach it to a help message (see below).
 - **Plan and trial:** the date your free trial started, which saved network you keep in the base version, and whether Google Play confirmed a Premium subscription on this phone and when it was last checked. The trial's start date and, if you subscribe, the subscription check also go to our server (see **Free trial record** and **Premium subscription check** below). The subscription's end date and whether it renews, which our server tells the app, are also kept on your phone.
+- **Devices on your network:** if you open the devices screen, the app looks at your local Wi-Fi network from your phone (and, with Premium or the trial, reads your modem's list of connected devices) to show their names, types and addresses. This is shown on your screen only and is never sent to us, unless it appears in a modem report you choose to send (see below).
+- **Modem nickname:** the name you give a modem in the app. It stays on your phone only.
 - **Unfinished modem reports:** if you send a modem report without the restart step (see below), the app remembers that network's Wi-Fi name, or its modem's address if Android hides the name, so it can offer to finish the report. It stays on your phone only.
 - **Location:** Android only shares the name of the Wi-Fi network you are connected to with apps that have precise location permission. We use that permission only to read the Wi-Fi name and recognize your saved networks. We never read, save or send your location.
 
@@ -102,7 +104,7 @@ If you have any questions or concerns about this Privacy Policy, or want your he
 ---
 
 # Política de privacidad (en español)
-Fecha de entrada en vigor: 2 de diciembre de 2026
+Fecha de entrada en vigor: 15 de diciembre de 2026
 
 Esta Política de privacidad se aplica a la app para Android ReiniciaWifi (“nosotros”). ReiniciaWifi reinicia tu propio módem o router desde tu teléfono.
 
@@ -112,6 +114,8 @@ Esta Política de privacidad se aplica a la app para Android ReiniciaWifi (“no
 - **Reinicio programado:** la hora y los días que eliges, la red guardada a la que aplica, si cada reinicio programado funcionó y la cuenta de reinicios que has hecho con la app. La programación se guarda cifrada; todo se queda solo en tu teléfono.
 - **Registros de reinicio:** un breve registro de tus últimos reinicios manuales y programados (cuándo, el resultado, el modelo y la dirección local de tu módem, y si tu teléfono permitía lo que necesita un reinicio programado). Se queda en tu teléfono, salvo que lo adjuntes a un mensaje de ayuda (ver abajo).
 - **Plan y prueba:** la fecha en que empezó tu prueba gratis, qué red guardada conservas en la versión base, y si Google Play confirmó en este teléfono una suscripción Premium y cuándo se revisó por última vez. La fecha de inicio de la prueba y, si te suscribes, la revisión de la suscripción también van a nuestro servidor (ver **Registro de la prueba gratis** y **Revisión de la suscripción Premium** abajo). La fecha en que termina la suscripción y si se renueva, que nuestro servidor le dice a la app, también se guardan en tu teléfono.
+- **Dispositivos de tu red:** si abres la pantalla de dispositivos, la app revisa desde tu teléfono tu red Wi-Fi local (y, con Premium o la prueba, lee la lista de aparatos conectados de tu módem) para mostrar sus nombres, tipos y direcciones. Solo se muestra en tu pantalla y nunca se nos envía, salvo que aparezca en un reporte de módem que decidas enviar (ver abajo).
+- **Alias del módem:** el nombre que le pones a un módem en la app. Se queda solo en tu teléfono.
 - **Reportes de módem a medias:** si envías un reporte de módem sin el paso del reinicio (ver abajo), la app recuerda el nombre del Wi-Fi de esa red, o la dirección de su módem si Android oculta el nombre, para ofrecerte terminar el reporte. Se queda solo en tu teléfono.
 - **Ubicación:** Android solo comparte el nombre de la red Wi-Fi a la que estás conectado con apps que tienen permiso de ubicación precisa. Usamos ese permiso solo para leer el nombre del Wi-Fi y reconocer tus redes guardadas. Nunca leemos, guardamos ni enviamos tu ubicación.
 
