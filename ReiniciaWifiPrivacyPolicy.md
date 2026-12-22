@@ -1,5 +1,5 @@
 # ReiniciaWifi
-Effective Date: December 15th 2026
+Effective Date: December 21st 2026
 
 *[Versión en español más abajo](#política-de-privacidad-en-español)*
 
@@ -36,6 +36,7 @@ We keep help messages only as long as we need them to help you. To have your mes
 When the app finds a modem it can't restart yet, the **Config** screen offers to send us a report so we can add that model. Nothing is sent until you review it and tap **Send**. A report includes:
 - **Your modem's own web page and the files it loads**, read from its address on your local network without signing in, and the modem's address and server name.
 - **If you choose to sign in and restart your modem on its page inside the app:** what that page sends to your modem and what your modem answers, including the pages you open there. This shows us how your modem signs in and restarts. It includes the modem's admin username and its temporary session codes, which stop working when the modem restarts.
+- Your email address, which is required to send a modem report, so we can write to you about it.
 - Your phone's support code and the same technical details as a help message.
 
 Your modem's pages can show information about your network, such as the Wi-Fi name, your internet connection's addresses (IP) and the names of the devices connected to it. Before a report leaves your phone, the app erases:
@@ -104,7 +105,7 @@ If you have any questions or concerns about this Privacy Policy, or want your he
 ---
 
 # Política de privacidad (en español)
-Fecha de entrada en vigor: 15 de diciembre de 2026
+Fecha de entrada en vigor: 21 de diciembre de 2026
 
 Esta Política de privacidad se aplica a la app para Android ReiniciaWifi (“nosotros”). ReiniciaWifi reinicia tu propio módem o router desde tu teléfono.
 
@@ -139,6 +140,7 @@ Conservamos los mensajes de ayuda solo el tiempo necesario para ayudarte. Para q
 Cuando la app encuentra un módem que todavía no puede reiniciar, la pantalla de **Ajustes** te ofrece enviarnos un reporte para que agreguemos ese modelo. No se envía nada hasta que lo revisas y tocas **Enviar**. Un reporte incluye:
 - **La página web de tu módem y los archivos que carga**, leídos desde su dirección en tu red local sin iniciar sesión, y la dirección y el nombre del servidor del módem.
 - **Si decides entrar y reiniciar tu módem en su página dentro de la app:** lo que esa página le envía a tu módem y lo que tu módem responde, incluidas las páginas que abras ahí. Esto nos muestra cómo tu módem inicia sesión y se reinicia. Incluye el usuario de administrador del módem y sus códigos de sesión temporales, que dejan de funcionar cuando el módem se reinicia.
+- Tu correo electrónico, necesario para enviar un reporte de módem, para escribirte sobre él.
 - El código de soporte de tu teléfono y los mismos datos técnicos que un mensaje de ayuda.
 
 Las páginas de tu módem pueden mostrar información de tu red, como el nombre del Wi-Fi, las direcciones (IP) de tu conexión a internet y los nombres de los aparatos conectados. Antes de que un reporte salga de tu teléfono, la app borra:
